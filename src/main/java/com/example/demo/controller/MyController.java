@@ -18,7 +18,7 @@ public class MyController {
 	MyService ms;
 	
 	@GetMapping("/{rcno}")
-	public Vehicle getrcno(@PathVariable String rcno) {
+	public Vehicle getrcno(@PathVariable int rcno) {
 		Vehicle v=ms.getvehicledata(rcno);
 		return v;
 	}
@@ -28,4 +28,4 @@ public class MyController {
 	
 	
 
-}
+
